@@ -143,7 +143,7 @@ const C = {
     ["What's the most spontaneous thing you've ever done?"],
     ["Who was your childhood hero?"],
     ["What's your favorite Thanksgiving memory?"],
-    ["What's a family tradition you want to keep going?"],
+    ["What's a tradition you grew up with that you love?"],
     ["What's something about someone at this table that you admire but have never told them?"]
   ],
   ml: [
@@ -156,23 +156,23 @@ const C = {
     "Finally finish a project they've been talking about for years",
     "Try something completely out of character, like skydiving or improv",
     "Reconnect with an old friend",
-    "Be the one who plans the best family outing",
-    "Be the first to visit someone else here",
-    "Be the happiest surprise of the year",
-    "Bring the best dish next year",
-    "Have the best story to tell next Thanksgiving",
-    "Pick up the most random new skill"
+    "Pick up the most random new skill",
+    "Take the most spontaneous trip",
+    "Start a side hustle",
+    "Become a morning person",
+    "Go viral online",
+    "Run into a celebrity"
   ],
   open: [
-    "What's one thing someone at this table will celebrate next year?",
-    "What will be the best new restaurant we discover together?",
-    "What new tradition will we start?",
-    "What will we all be laughing about next Thanksgiving?",
-    "What song or show will everyone be obsessed with?",
+    "What's one thing you're hoping to celebrate by next Thanksgiving?",
+    "What's one thing you want to learn this year?",
+    "What's one habit you'll actually stick to this year?",
+    "What song or show will everyone be obsessed with next year?",
     "What's one goal you're betting the person to your left will hit?",
-    "How many babies, weddings, or engagements will this group celebrate?",
-    "What will be the most-used phrase in the family group chat?",
-    "Where's the best place one of us will travel?"
+    "What will be the biggest news story of the year?",
+    "What will a latte cost next Thanksgiving?",
+    "What will be the hot new gadget or app next year?",
+    "Where's the coolest place you'll travel this year?"
   ]
 };
 const CHEERS = ["Mamma mia!","Bellissimo!","Ay, che bello!","Perfetto!","Mangia!","Salute!"];
@@ -582,7 +582,7 @@ function renderHost(){
     h = `<div class="emoji">🥧🍷🦃</div><h1>Grazie, famiglia!</h1><p class="sub">Final standings</p>${scoreboard()}
       <div class="divider">✦ ✦ ✦</div><p class="mid">Sealed for next Thanksgiving</p>
       <div class="preds">${G.preds.map(p=>`<div><b>${esc(p.q)}</b><br>${esc(p.a)}</div>`).join('') || '<div>No predictions this year.</div>'}</div>
-      <div class="center" style="margin-top:14px"><button class="btn green" id="copy">📋 Copy predictions to save</button><p class="note" id="copied">Paste them into a note or the family group chat so you can open them in 2027.</p>
+      <div class="center" style="margin-top:14px"><button class="btn green" id="copy">📋 Copy predictions to save</button><p class="note" id="copied">Paste them into a note or a group chat so you can open them in 2027.</p>
       <button class="btn ghost small" id="again">Play again</button></div>`;
     app.innerHTML = h;
     document.getElementById('copy').onclick = () => {
